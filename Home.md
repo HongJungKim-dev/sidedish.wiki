@@ -7,3 +7,5 @@
 ### [회고](https://github.com/HongJungKim-dev/sidedish/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-(4%EC%9B%94-18%EC%9D%BC-~-4%EC%9B%94-22%EC%9D%BC))
 
 ### [설계](https://github.com/HongJungKim-dev/sidedish/wiki/%EC%84%A4%EA%B3%84)
+
+### [고민한 사항](https://github.com/HongJungKim-dev/sidedish/wiki/%EA%B3%A0%EB%AF%BC%ED%95%9C-%EC%82%AC%ED%95%AD)
