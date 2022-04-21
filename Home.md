@@ -5,3 +5,5 @@
 ### [협업전략](https://github.com/HongJungKim-dev/sidedish/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 
 ### [회고](https://github.com/HongJungKim-dev/sidedish/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-(4%EC%9B%94-18%EC%9D%BC-~-4%EC%9B%94-22%EC%9D%BC))
+
+### [설계](https://github.com/HongJungKim-dev/sidedish/wiki/%EC%84%A4%EA%B3%84)
